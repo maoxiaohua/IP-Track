@@ -33,6 +33,12 @@ ENV/
 # Visio diagrams (never commit - may contain sensitive network topology)
 *.vsdx
 
+# Switch/network device config backups (never commit - contain passwords,
+# SNMP communities, ACLs and topology). Runtime data lives here.
+backend/data/
+*.cfg
+!setup.cfg
+
 # Local credential inventory (never commit)
 credentials.local.*
 
