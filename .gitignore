@@ -30,6 +30,9 @@ ENV/
 .env.local
 .env.*.local
 
+# Visio diagrams (never commit - may contain sensitive network topology)
+*.vsdx
+
 # Local credential inventory (never commit)
 credentials.local.*
 
